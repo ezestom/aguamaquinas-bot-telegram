@@ -1,0 +1,7 @@
+# Copiá este archivo como .dev.vars y completalo. .dev.vars NO se sube a ningún lado.
+# Los mismos valores se cargan en Cloudflare con: npx wrangler secret put NOMBRE
+TELEGRAM_BOT_TOKEN=
+# Una clave larga inventada por vos (letras y números, sin espacios). Telegram la manda en cada mensaje.
+TELEGRAM_WEBHOOK_SECRET=
+GROQ_API_KEY=
+NOTION_TOKEN=

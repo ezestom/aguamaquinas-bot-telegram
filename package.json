@@ -1,0 +1,20 @@
+{
+  "name": "aguamaquinas-bot-telegram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bot de Telegram que anota pendientes de Agua Máquinas en Notion a partir de audios o texto.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "logs": "wrangler tail",
+    "webhook": "node --env-file=.dev.vars scripts/set-webhook.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

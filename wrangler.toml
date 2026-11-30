@@ -1,0 +1,16 @@
+name = "aguamaquinas-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Valores públicos (no son claves). Las claves van como "secrets": ver README.
+[vars]
+# IDs de Telegram autorizados, separados por coma. Mandale /id al bot para saber el tuyo.
+ALLOWED_USER_IDS = "1944908185"
+# Base "Pendientes" dentro de la página "Agua Máquinas · Pendientes".
+NOTION_DATABASE_ID = "42835265cc99817c95a1e440c27c2af2"
+GROQ_MODEL = "openai/gpt-oss-120b"
+GROQ_TRANSCRIBE_MODEL = "whisper-large-v3-turbo"
+TIMEZONE = "America/Argentina/Buenos_Aires"
+
+[observability]
+enabled = true
